@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Highmixware | User-centered AI transformation: process and software, built together</title>
+<meta name="description" content="Highmixware is a user-centered AI transformation (AX) firm. One team handles both consulting and development, building the processes and software that fit how your people actually work, from workflow automation and internal tools to factory and machine software. The first consultation is free, and you can try a near-finished demo before signing a contract.">
+<link rel="alternate" hreflang="ko" href="https://highmixware.com/">
+<link rel="alternate" hreflang="en" href="https://highmixware.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://highmixware.com/">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f6f3;
+  --surface:#fbfaf8;
+  --ink:#111111;
+  --muted:#5f5f5c;
+  --faint:#8d8c87;
+  --rule:#dedcd6;
+  --rule-strong:#111111;
+  --accent:#2a3fd0;
+  --btn-bg:#111111;
+  --btn-fg:#ffffff;
+  --f-sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#121212;
+    --surface:#181817;
+    --ink:#ededea;
+    --muted:#a9a8a3;
+    --faint:#7d7c77;
+    --rule:#2d2d2b;
+    --rule-strong:#ededea;
+    --accent:#8c9bff;
+    --btn-bg:#ededea;
+    --btn-fg:#111111;
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:16px;line-height:1.65;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.mono{font-family:var(--f-mono);font-size:12px;line-height:1.4;letter-spacing:.02em;color:var(--faint)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:32px}
+.wordmark{font-weight:600;font-size:17px;letter-spacing:-.02em;text-decoration:none}
+.menu{display:flex;align-items:center;gap:32px;list-style:none;margin:0;padding:0;font-size:14px}
+.menu a{text-decoration:none;color:var(--muted)}
+.menu a:hover{color:var(--ink)}
+.menu a.btn{color:var(--btn-fg)}
+.menu .lang a{font-size:13px;color:var(--ink);padding-left:20px;border-left:1px solid var(--rule)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;background:var(--btn-bg);color:var(--btn-fg);border:1px solid var(--btn-bg);font-size:14px;font-weight:500;text-decoration:none;border-radius:0}
+.btn:hover{opacity:.86}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-sm{min-height:36px;padding:6px 14px;font-size:13px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+
+/* section grid: rail + content */
+.sec{border-top:1px solid var(--rule)}
+.sec .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 48px;padding-top:96px;padding-bottom:104px}
+.rail{display:flex;gap:12px;align-items:baseline;padding-top:6px}
+.rail .num{font-family:var(--f-mono);font-size:12px;color:var(--faint)}
+.rail .name{font-size:14px;color:var(--muted)}
+.body{max-width:820px}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;margin:0}
+h2{font-size:clamp(26px,2.6vw,34px);line-height:1.3;text-wrap:balance}
+.lede{font-size:18px;line-height:1.7;color:var(--muted);margin:20px 0 0;max-width:38em}
+.lede + .lede{margin-top:12px}
+
+/* hero */
+.hero .wrap{padding-top:120px;padding-bottom:96px}
+.hero h1{font-size:clamp(32px,4.2vw,52px);line-height:1.22;max-width:21em;text-wrap:balance}
+.hero h1 span{display:block;color:var(--faint);font-weight:500}
+.hero .lede{max-width:40em;margin-top:32px}
+
+/* facts strip */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule-strong);margin-top:96px}
+.facts div{padding:20px 24px 4px 0}
+.facts div + div{padding-left:24px;border-left:1px solid var(--rule)}
+.facts dt{font-family:var(--f-mono);font-size:12px;color:var(--faint);margin-bottom:8px}
+.facts dd{margin:0;font-size:16px;line-height:1.5;font-weight:500}
+
+/* ruled rows */
+.rows{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--rule-strong);counter-reset:r}
+.rows li{display:grid;grid-template-columns:40px minmax(0,1fr) minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.rows li::before{counter-increment:r;content:counter(r,decimal-leading-zero);font-family:var(--f-mono);font-size:12px;color:var(--faint);padding-top:4px}
+.rows b{font-weight:500;font-size:17px;line-height:1.5}
+.rows span{color:var(--muted);font-size:15px}
+
+/* comparison table */
+.cmp{width:100%;border-collapse:collapse;margin-top:48px;font-size:15px;line-height:1.55}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:16px 16px 16px 0;border-bottom:1px solid var(--rule)}
+.cmp thead th{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--faint);border-bottom:1px solid var(--rule-strong);padding-bottom:12px}
+.cmp thead th.ours{color:var(--accent)}
+.cmp tbody th{font-weight:400;color:var(--faint);width:22%;font-size:14px}
+.cmp td{color:var(--muted);width:36%}
+.cmp td.ours{color:var(--ink);font-weight:500}
+
+/* demo flow */
+.flow{margin:48px 0 0;border:1px solid var(--rule);background:var(--surface);padding:36px 40px 32px}
+.flow figcaption{font-size:17px;font-weight:500;padding-bottom:24px;margin-bottom:28px;border-bottom:1px solid var(--rule)}
+.flow-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.fh{font-family:var(--f-mono);font-size:12px;color:var(--faint);margin-bottom:20px}
+.fh.ours{color:var(--accent)}
+.fz{list-style:none;margin:0;padding:0 0 4px 22px;position:relative;display:flex;flex-direction:column;gap:16px}
+.fz::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1px;background:var(--rule)}
+.fz.ours::before{background:var(--accent)}
+.fz li{position:relative;font-size:15px;line-height:1.45;color:var(--muted)}
+.fz.ours li{color:var(--ink)}
+.fz li::before{content:"";position:absolute;left:-22px;top:6px;width:9px;height:9px;background:var(--surface);border:1px solid var(--faint)}
+.fz.ours li::before{border-color:var(--accent)}
+.fz li.see::before{background:var(--ink);border-color:var(--ink)}
+.fz.ours li.see::before{background:var(--accent);border-color:var(--accent)}
+.fz li small{display:block;font-size:12px;color:var(--faint);margin-top:2px}
+.fz.ours li small{color:var(--accent)}
+.c1{grid-column:1}.c2{grid-column:2}.r1{grid-row:1}.r2{grid-row:2}.r4{grid-row:4}
+.gate{grid-column:1/-1;grid-row:3;position:relative;display:flex;justify-content:center;margin:22px 0}
+.gate::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--faint)}
+.gate span{position:relative;background:var(--surface);padding:0 12px;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+
+/* three column notes */
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px}
+.cols3 > div{border-top:1px solid var(--rule-strong);padding-top:16px}
+.cols3 h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.cols3 p{margin:0;color:var(--muted);font-size:15px}
+
+/* services table */
+.svc{margin-top:48px;border-top:1px solid var(--rule-strong)}
+.svc-row{display:grid;grid-template-columns:180px minmax(0,1fr) minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.svc-row.head{font-family:var(--f-mono);font-size:12px;color:var(--faint);padding:12px 0}
+.svc-row h3{font-size:16px;font-weight:600}
+.svc-row p{margin:0;color:var(--muted)}
+.svc-note{margin:24px 0 0;color:var(--muted);font-size:15px}
+
+/* process */
+.stages{list-style:none;margin:48px 0 0;padding:0}
+.stage{border-top:1px solid var(--rule-strong);padding:20px 0 36px;display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px}
+.stage-head .mono{display:block;margin-bottom:6px}
+.stage-head h3{font-size:18px;line-height:1.4}
+.stage-head .when{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.stage-head .when.free{color:var(--accent)}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.steps li:first-child{padding-top:0}
+.steps li:last-child{border-bottom:0}
+.steps b{font-weight:500}
+.steps span{color:var(--muted)}
+.steps.simple li{display:block}
+.stage-gate{display:flex;align-items:center;gap:16px;margin:0 0 4px;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.stage-gate::before,.stage-gate::after{content:"";flex:1;border-top:1px dashed var(--faint)}
+.fine{margin:8px 0 0;font-size:13px;color:var(--faint)}
+
+/* founder */
+.person{display:grid;grid-template-columns:160px minmax(0,1fr);gap:32px;align-items:end;margin-top:48px;padding-bottom:32px;border-bottom:1px solid var(--rule-strong)}
+.person img{width:160px;height:200px;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.04)}
+.person .pname{font-size:22px;font-weight:600;letter-spacing:-.02em}
+.person .prole{color:var(--muted);margin-top:2px}
+.person .pedu{margin-top:16px;font-size:14px;color:var(--muted);line-height:1.7}
+.skills{margin:0;padding:0}
+.skills > div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted);font-size:15px}
+.past{margin-top:48px}
+.past ul{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--rule-strong)}
+.past li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:15px}
+
+/* contact */
+.mail{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--rule-strong)}
+.mail .alt{font-size:14px;color:var(--muted)}
+.mail .addr{font-family:var(--f-mono);font-size:15px;color:var(--ink);margin-left:6px;text-underline-offset:4px}
+
+/* footer */
+footer{border-top:1px solid var(--rule)}
+footer .wrap{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:16px 48px;padding-top:40px;padding-bottom:56px;font-size:12px;line-height:1.8;color:var(--faint)}
+footer dl{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
+footer dt{display:inline}
+footer dd{display:inline;margin:0 0 0 6px;color:var(--muted)}
+footer .wordmark{font-size:15px;color:var(--ink)}
+
+/* responsive */
+@media (max-width:1000px){
+  .sec .wrap{grid-template-columns:1fr;gap:20px}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--rule);margin-top:8px}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .wrap{padding:0 20px}
+  .menu li:not(:last-child):not(.lang){display:none}
+  .menu{gap:16px}
+  .menu .lang a{padding-left:0;border-left:0}
+  .hero .wrap{padding-top:72px;padding-bottom:64px}
+  .sec .wrap{padding-top:64px;padding-bottom:72px}
+  .facts{margin-top:64px}
+  .lede{font-size:16px}
+  .rows li{grid-template-columns:32px minmax(0,1fr);gap:4px 12px}
+  .rows li span{grid-column:2}
+  .cmp{font-size:14px}
+  .cmp tbody th{width:24%;font-size:13px}
+  .flow{padding:24px 18px}
+  .flow-grid{column-gap:20px}
+  .fz li{font-size:14px}
+  .cols3{grid-template-columns:1fr;gap:24px}
+  .svc-row{grid-template-columns:1fr;gap:4px}
+  .svc-row.head{display:none}
+  .svc-row p::before{font-family:var(--f-mono);font-size:11px;color:var(--faint);margin-right:8px}
+  .svc-row p.p::before{content:"Process"}
+  .svc-row p.s::before{content:"Software"}
+  .stage{grid-template-columns:1fr;gap:16px}
+  .steps li{grid-template-columns:1fr;gap:2px}
+  .person{grid-template-columns:112px minmax(0,1fr);gap:20px}
+  .person img{width:112px;height:140px}
+  .skills > div{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Highmixware home">Highmixware</a>
+    <nav aria-label="Main menu">
+      <ul class="menu">
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li class="lang"><a href="../" hreflang="ko" lang="ko">한국어</a></li>
+        <li><a class="btn btn-sm" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">Book a call</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>We build AI transformation that fits your company. <span>We start with the people doing the work, then design the process and the software together.</span></h1>
+      <p class="lede">Highmixware is a user-centered AI transformation (AX) firm where one team does both the consulting and the development. We get to know your operations first, then build the way of working and the software to match.</p>
+      <div class="actions">
+        <a class="btn" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">Book a 30-min call</a>
+        <a class="btn btn-ghost" href="#process">See how we work</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Team</dt><dd>Consulting and development in one team</dd></div>
+        <div><dt>Proof</dt><dd>A near-finished demo before you sign</dd></div>
+        <div><dt>Scope</dt><dd>From office work to the factory floor</dd></div>
+        <div><dt>Background</dt><dd>PhD in Computer Science (HCI), KAIST</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="problems" aria-labelledby="problems-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">01</span><span class="name">Problem</span></div>
+      <div class="body">
+        <h2 id="problems-title">There's a reason AI projects often don't make work easier.</h2>
+        <ol class="rows">
+          <li><b>The process you were handed doesn't fit your company</b><span>It was designed without really looking at the floor, so it drifts apart from how work actually gets done.</span></li>
+          <li><b>Your people have to bend to the software</b><span>Staff give up the methods they know to fit the tool, and end up back in Excel.</span></li>
+          <li><b>What was proposed isn't what got built</b><span>When consulting and development run separately, the original intent gets lost before it reaches the product.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="approach" aria-labelledby="approach-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">02</span><span class="name">Approach</span></div>
+      <div class="body">
+        <h2 id="approach-title">Consulting and development belong together.</h2>
+        <p class="lede">Good results come when the process and the software change together. Until now, the two were split between different firms. Now that AI has made development dramatically faster, one team can own the whole journey, from understanding your business to shipping the product.</p>
+        <table class="cmp">
+          <caption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Typical AX compared with Highmixware's user-centered AX</caption>
+          <thead>
+            <tr><th scope="col">&nbsp;</th><th scope="col">Typical AX</th><th scope="col" class="ours">User-centered AX · Highmixware</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Starting point</th><td>A ready-made solution</td><td class="ours">The people doing the work</td></tr>
+            <tr><th scope="row">Process</th><td>Designed and handed over</td><td class="ours">Shaped together, based on field research and analysis</td></tr>
+            <tr><th scope="row">Who adapts</th><td>People adapt to the software</td><td class="ours">The software adapts to people</td></tr>
+            <tr><th scope="row">Team</th><td>Separate consultants and developers</td><td class="ours">One team from start to finish</td></tr>
+            <tr><th scope="row">When you see results</th><td>After the contract</td><td class="ours">Before the contract, in a near-finished demo</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="tryfirst" aria-labelledby="tryfirst-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">03</span><span class="name">Demo first</span></div>
+      <div class="body">
+        <h2 id="tryfirst-title">We prove we understood you with a near-finished demo.</h2>
+        <p class="lede">Understanding should be shown with something you can actually use, not with words.</p>
+        <figure class="flow">
+          <figcaption>Try the demo first, and sign only if you like it.</figcaption>
+          <div class="flow-grid">
+            <div class="fh c1 r1">Typical approach</div>
+            <div class="fh ours c2 r1">Highmixware</div>
+            <ol class="fz c1 r2"><li>Write a spec</li><li>Quote</li></ol>
+            <ol class="fz ours c2 r2"><li>Free consultation</li><li>Field research and analysis</li><li>Improvement plan and cost estimate</li><li class="see">Near-finished demo<small>You see the product here, first</small></li></ol>
+            <div class="gate"><span>Contract</span></div>
+            <ol class="fz c1 r4"><li>Development</li><li class="see">Review results<small>The first time you see the product</small></li></ol>
+            <ol class="fz ours c2 r4"><li>Process and product rollout</li></ol>
+          </div>
+        </figure>
+        <div class="cols3">
+          <div><h3>Decide without risk</h3><p>You decide after seeing a near-finished demo, so there are no surprises in what you get.</p></div>
+          <div><h3>Gauge the impact upfront</h3><p>Having used it yourself, you can estimate the time and cost it will save.</p></div>
+          <div><h3>Priced on outcomes</h3><p>We talk about the value of the result in front of you, not how many people work for how many months.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">04</span><span class="name">Services</span></div>
+      <div class="body">
+        <h2 id="services-title">We change how you work, and the tools you work with.</h2>
+        <div class="svc" role="table" aria-label="Process and software by service area">
+          <div class="svc-row head" role="row"><span role="columnheader">Area</span><span role="columnheader">Process</span><span role="columnheader">Software</span></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Automating repetitive work</h3><p class="p" role="cell">Rework how spreadsheets, quotes and settlements flow</p><p class="s" role="cell">Automate what used to be done by hand</p></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Internal management</h3><p class="p" role="cell">Set rules and owners for customers, inventory and schedules</p><p class="s" role="cell">One dedicated tool to manage it all</p></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Factory and field</h3><p class="p" role="cell">Map how production, quality and equipment data moves</p><p class="s" role="cell">Factory tools built for your floor</p></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Reports and dashboards</h3><p class="p" role="cell">Define the numbers that matter and how often to check them</p><p class="s" role="cell">Screens that show those numbers at a glance</p></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Improving existing systems</h3><p class="p" role="cell">Find where your current systems get stuck</p><p class="s" role="cell">Fix them or connect them to other systems</p></div>
+          <div class="svc-row" role="row"><h3 role="rowheader">Websites</h3><p class="p" role="cell">Design how inquiries and bookings come in</p><p class="s" role="cell">A site that takes visitors from introduction to booking</p></div>
+        </div>
+        <p class="svc-note">We handle other work too. If you need software that understands machines and electronics, such as equipment, sensors and shop-floor displays, let's talk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">05</span><span class="name">Process</span></div>
+      <div class="body">
+        <h2 id="process-title">Understand, show, then change together.</h2>
+        <p class="lede">Before any contract, we build and show you a near-finished demo. If you like it, we sign. If not, you don't have to buy anything.</p>
+        <ol class="stages">
+          <li class="stage">
+            <div class="stage-head"><span class="mono">Step 01</span><h3>Understanding and demo</h3><span class="when free">Before contract · Free</span></div>
+            <ol class="steps">
+              <li><b>Free consultation</b><span>We listen to your daily repetitive work and pain points</span></li>
+              <li><b>Field research and analysis</b><span>We observe the people and the flow of real work</span></li>
+              <li><b>Improvement plan and cost estimate</b><span>Together we define how work will change and what the software should do, and we give you a cost estimate</span></li>
+              <li><b>Near-finished demo</b><span>We build a demo you can try with sample data</span></li>
+              <li><b>Decide</b><span>If you like it, we sign. If not, that's the end of it</span></li>
+            </ol>
+          </li>
+          <li class="stage-gate" aria-hidden="true">Contract</li>
+          <li class="stage">
+            <div class="stage-head"><span class="mono">Step 02</span><h3>Process and product rollout</h3><span class="when">After contract</span></div>
+            <ul class="steps simple">
+              <li>Put the new way of working into practice on site</li>
+              <li>Connect to your company's real data</li>
+              <li>Install and hand over at production quality</li>
+            </ul>
+          </li>
+          <li class="stage">
+            <div class="stage-head"><span class="mono">Step 03</span><h3>Adoption and operations</h3><span class="when">As needed</span></div>
+            <ul class="steps simple">
+              <li>User training</li>
+              <li>Always-on help through a dedicated chatbot</li>
+              <li>Ongoing operations, if you want</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="fine">If needed, we sign an NDA before the first consultation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="founder" aria-labelledby="founder-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">06</span><span class="name">Founder</span></div>
+      <div class="body">
+        <h2 id="founder-title">Understanding people and building software, done by the same person.</h2>
+        <p class="lede">User research, software and on-site equipment are covered by one person, so there's no need to hand consulting and development to separate firms.</p>
+        <div class="person">
+          <img src="../portrait.jpg" alt="Keunwoo Park, CEO" width="200" height="200">
+          <div>
+            <div class="pname">Keunwoo Park</div>
+            <div class="prole">CEO</div>
+            <div class="pedu">PhD in Computer Science, KAIST<br>BS in Mechanical Engineering and Computer Science, KAIST</div>
+          </div>
+        </div>
+        <dl class="skills">
+          <div><dt>Understanding users (consulting)</dt><dd>Researched how people actually work and use tools in HCI (human-computer interaction), with papers published at leading international conferences. That experience is the basis for observing the field and finding the root of a problem.</dd></div>
+          <div><dt>Software development</dt><dd>Designs and builds software that people actually use, from business tools to AI-powered systems.</dd></div>
+          <div><dt>Mechanical and electronic systems</dt><dd>With training in both mechanical engineering and computer science, also takes on field problems that involve equipment and sensors.</dd></div>
+        </dl>
+        <div class="past">
+          <div class="mono">Past projects</div>
+          <ul>
+            <li>As Chief Product Officer (CPO) of an early-childhood startup, built its app service and internal content and inventory management systems</li>
+            <li>Contributed to feature development for laser-cutting manufacturing software at a German startup</li>
+            <li>Took part in building an AI agent on unstructured data for a mid-sized Korean manufacturer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="rail"><span class="num">07</span><span class="name">Contact</span></div>
+      <div class="body">
+        <h2 id="contact-title">Tell us how you work today, just as it is.</h2>
+        <p class="lede">It's fine if you don't know where to start. Book a 30-minute video call (Google Meet) at a time that suits you, or send us an email. The first consultation and the demo are free.</p>
+        <div class="mail">
+          <a class="btn" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">Book a 30-min call</a>
+          <span class="alt">or email <a class="addr" href="mailto:keunwoopark.524@gmail.com?subject=Consultation%20inquiry">keunwoopark.524@gmail.com</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="wordmark">Highmixware</span></div>
+    <dl>
+      <div><dt>Company</dt><dd>컨텍스트머신 (KontextMachine)</dd></div>
+      <div><dt>CEO</dt><dd>Keunwoo Park</dd></div>
+      <div><dt>Business registration no.</dt><dd>512-36-01175</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:keunwoopark.524@gmail.com">keunwoopark.524@gmail.com</a></dd></div>
+    </dl>
+    <div>© 2026 KontextMachine</div>
+  </div>
+</footer>
+
+</body>
+</html>
