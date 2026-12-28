@@ -2,8 +2,8 @@
 // Both pages load this file. The ID and the label come from the conversion
 // "Highmixware contact click" in Google Ads.
 (function () {
-  var TAG_ID = 'AW-TAG_ID';
-  var LABEL = 'CONVERSION_LABEL';
+  var TAG_ID = 'AW-18371731042';
+  var LABEL = 'LiqhCJ7R4tYdEOK8qbhE';
   var CONTACT_LINKS = 'a[href^="https://calendar.app.google/"], a[href^="mailto:"]';
 
   window.dataLayer = window.dataLayer || [];
