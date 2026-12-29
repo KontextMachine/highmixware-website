@@ -1,4 +1,4 @@
-// Google Ads counts a click on an email link as one contact.
+// Google Ads counts a click on the chat button or an email link as one contact.
 // Both pages load this file. The ID and the label come from the conversion
 // "Highmixware contact click" in Google Ads.
 (function () {
@@ -13,9 +13,17 @@
   gtag('js', new Date());
   gtag('config', TAG_ID);
 
-  // The link opens the mail app, so the page stays open and the request is sent.
+  // The Moduil script adds the button and its chat window in one <moduil-chat> element.
+  // A click in the chat window, such as on its close button, is not a contact.
+  function opensChat(event) {
+    return event.target.closest('moduil-chat') && !event.composedPath().some(function (node) {
+      return node instanceof Element && node.getAttribute('role') === 'dialog';
+    });
+  }
+
+  // The chat and the mail app leave the page open, so the request is sent.
   document.addEventListener('click', function (event) {
-    if (event.target.closest(EMAIL_LINKS)) {
+    if (event.target.closest(EMAIL_LINKS) || opensChat(event)) {
       gtag('event', 'conversion', { send_to: TAG_ID + '/' + LABEL });
     }
   });
