@@ -1,10 +1,10 @@
-// Google Ads counts a click on a booking link or an email link as one contact.
+// Google Ads counts a click on an email link as one contact.
 // Both pages load this file. The ID and the label come from the conversion
 // "Highmixware contact click" in Google Ads.
 (function () {
   var TAG_ID = 'AW-18371731042';
   var LABEL = 'LiqhCJ7R4tYdEOK8qbhE';
-  var CONTACT_LINKS = 'a[href^="https://calendar.app.google/"], a[href^="mailto:"]';
+  var EMAIL_LINKS = 'a[href^="mailto:"]';
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
@@ -13,9 +13,9 @@
   gtag('js', new Date());
   gtag('config', TAG_ID);
 
-  // Each link opens a new tab or the mail app, so the page stays open and the request is sent.
+  // The link opens the mail app, so the page stays open and the request is sent.
   document.addEventListener('click', function (event) {
-    if (event.target.closest(CONTACT_LINKS)) {
+    if (event.target.closest(EMAIL_LINKS)) {
       gtag('event', 'conversion', { send_to: TAG_ID + '/' + LABEL });
     }
   });

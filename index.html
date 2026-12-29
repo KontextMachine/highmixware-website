@@ -61,14 +61,12 @@ img{max-width:100%;display:block}
 .menu{display:flex;align-items:center;gap:32px;list-style:none;margin:0;padding:0;font-size:14px}
 .menu a{text-decoration:none;color:var(--muted)}
 .menu a:hover{color:var(--ink)}
-.menu a.btn{color:var(--btn-fg)}
 .menu .lang a{font-size:13px;color:var(--ink);padding-left:20px;border-left:1px solid var(--rule)}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;background:var(--btn-bg);color:var(--btn-fg);border:1px solid var(--btn-bg);font-size:14px;font-weight:500;text-decoration:none;border-radius:0}
 .btn:hover{opacity:.86}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn-sm{min-height:36px;padding:6px 14px;font-size:13px}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
 
 /* section grid: rail + content */
@@ -188,7 +186,7 @@ h2{font-size:clamp(26px,2.6vw,34px);line-height:1.3;text-wrap:balance}
 
 /* footer */
 footer{border-top:1px solid var(--rule)}
-footer .wrap{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:16px 48px;padding-top:40px;padding-bottom:56px;font-size:12px;line-height:1.8;color:var(--faint)}
+footer .wrap{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:16px 48px;padding-top:40px;padding-bottom:116px;font-size:12px;line-height:1.8;color:var(--faint)}
 footer dl{margin:0;display:flex;flex-wrap:wrap;gap:0 24px}
 footer dt{display:inline}
 footer dd{display:inline;margin:0 0 0 6px;color:var(--muted)}
@@ -231,6 +229,7 @@ footer .privacy a{color:var(--muted);text-decoration:underline}
 }
 </style>
 <script src="contact-clicks.js" defer></script>
+<script async src="https://moduil.com/chat.js" data-worker="keunwoo"></script>
 </head>
 <body>
 
@@ -244,7 +243,6 @@ footer .privacy a{color:var(--muted);text-decoration:underline}
         <li><a href="#process">진행 방식</a></li>
         <li><a href="#founder">대표</a></li>
         <li class="lang"><a href="en/" hreflang="en" lang="en">EN</a></li>
-        <li><a class="btn btn-sm" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">상담 예약</a></li>
       </ul>
     </nav>
   </div>
@@ -258,7 +256,6 @@ footer .privacy a{color:var(--muted);text-decoration:underline}
       <p class="sub"><span>따로 소프트웨어팀을 꾸리지 않으셔도 됩니다.</span> <span>하이믹스웨어가 귀사의 사내 소프트웨어팀이 되어 드립니다.</span></p>
       <p class="lede">반도체 파운드리가 고객의 설계를 칩으로 만들어 주듯, 하이믹스웨어는 고객이 일하는 방식을 소프트웨어로 만들어 드립니다. 현장을 먼저 이해하고 업무 프로세스까지 함께 설계합니다. AI로 개발이 빨라지면서, 기성 솔루션에 맞추는 대신 우리 회사 전용 소프트웨어를 갖는 것이 현실적인 선택이 되었습니다.</p>
       <div class="actions">
-        <a class="btn" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">30분 상담 예약</a>
         <a class="btn btn-ghost" href="#process">진행 방식 보기</a>
       </div>
       <dl class="facts">
@@ -438,10 +435,9 @@ footer .privacy a{color:var(--muted);text-decoration:underline}
       <div class="rail"><span class="num">07</span><span class="name">문의</span></div>
       <div class="body">
         <h2 id="contact-title">지금 일하는 방식을 그대로 이야기해 주세요.</h2>
-        <p class="lede">어디서부터 바꿔야 할지 몰라도 괜찮습니다. 편한 시간에 30분 화상 상담(Google Meet)을 예약하시거나, 이메일로 고민을 보내 주세요.</p>
+        <p class="lede">어디서부터 바꿔야 할지 몰라도 괜찮습니다. 오른쪽 아래 채팅이나 이메일로 고민을 보내 주세요.</p>
         <div class="mail">
-          <a class="btn" href="https://calendar.app.google/7BqMqkmHsa4GVNXu6" target="_blank" rel="noopener">30분 상담 예약</a>
-          <span class="alt">또는 이메일 <a class="addr" href="mailto:keunwoopark.524@gmail.com?subject=%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98">keunwoopark.524@gmail.com</a></span>
+          <span class="alt">이메일 <a class="addr" href="mailto:keunwoopark.524@gmail.com?subject=%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98">keunwoopark.524@gmail.com</a></span>
         </div>
       </div>
     </div>
@@ -459,7 +455,7 @@ footer .privacy a{color:var(--muted);text-decoration:underline}
       <div><dt>이메일</dt><dd><a href="mailto:keunwoopark.524@gmail.com">keunwoopark.524@gmail.com</a></dd></div>
     </dl>
     <div>© 2026 컨텍스트머신</div>
-    <p class="privacy">이 사이트는 광고 성과를 측정하기 위해 Google Ads 쿠키를 사용하며, 상담 예약과 이메일 링크 클릭을 집계합니다. 맞춤 광고에는 사용하지 않습니다. 쿠키는 브라우저 설정에서 차단할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">Google의 데이터 사용 방식</a></p>
+    <p class="privacy">이 사이트는 광고 성과를 측정하기 위해 Google Ads 쿠키를 사용하며, 이메일 링크 클릭을 집계합니다. 맞춤 광고에는 사용하지 않습니다. 쿠키는 브라우저 설정에서 차단할 수 있습니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">Google의 데이터 사용 방식</a></p>
   </div>
 </footer>
 
